@@ -23,7 +23,7 @@ This is where creating a Windows shortcut that reports itself as the desired App
 
 Various programs either lack their own jumplists or only have recent items jumplists that offer limited functionality. In such cases it's variously possible to use the a modified Windows shortcut in addition to Jumplist Creator (with its ability to launch a different program on open) to effectively make a taskbar item that behaves like the original program's taskbar item but with a custom jumplist.
 
-> Keep in mind if a program has an existing jumplist it varies how well this works. Some tests below document my own experiences.
+> Keep in mind if a program has an existing jumplist it varies how well this works. Some [tests below](#programs-tested-with-custom-appids--custom-jumplists) document my own experiences.
 
 ---
 
