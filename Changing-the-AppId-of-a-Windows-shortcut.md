@@ -69,7 +69,7 @@ That's it. Now you can drag that LNK into the taskbar to pin it and any windows 
 
 ## Examples
 
-MPC-HC Portable with a modified Jumplist Creator shortcut:
+A modified Jumplist Creator shortcut to behave like MPC-HC Portable:
 
 https://github.com/user-attachments/assets/29b193b4-d9df-47c5-9863-f30e10c093a3
 
