@@ -23,7 +23,7 @@ This is where creating a Windows shortcut that reports itself as the desired App
 
 Various programs either lack their own jumplists or only have recent items jumplists that offer limited functionality. In such cases it's variously possible to use the a modified Windows shortcut in addition to Jumplist Creator (with its ability to launch a different program on open) to effectively make a taskbar item that behaves like the original program's taskbar item but with a custom jumplist.
 
-> Keep in mind if a program has an existing jumplist it varies how well this works. Some [tests below](#programs-tested-with-custom-appids--custom-jumplists) document my own experiences.
+> Keep in mind if a program has an existing jumplist it varies how well this works. Some [tests below](#tests-with-custom-appids--custom-jumplists) document my own experiences.
 
 ---
 
@@ -79,7 +79,7 @@ Effectively this makes the taskbar item behave like it was MPC-HC entirely. The 
 
 ---
 
-## Programs tested with custom AppIds + custom jumplists
+## Tests with custom AppIds + custom jumplists
 
 In my experience all the programs I've tested behave fine if just using an LNK modified with an a different AppId, since it's not affecting the jumplist but only how Windows groups together taskbar items. If you only want to group related windows together under a custom LNK then the following list isn't relevant.
 
@@ -91,7 +91,7 @@ The following list are specifically tests when *also* the LNK modified is a shor
 > [!WARNING]  
 > These just represent my own experiences. Any tests adding custom jumplists via a custom AppId LNK are at your own risk/responsibility.
 
-| Program | Status |  Notes |
+| Program being associated | Status |  Notes |
 | - | - | - |
 | File Explorer | Issues | When adding a custom jumplist it only works the first time then subsequently can't be updated. In Windows 11 the original recent files only jumplist can be reverted to by deleting its `f01b4d95cf55d32a.customDestinations-ms` file (keep in mind *Quick Access* shortcuts will be reset to defaults when doing so). |
 | `HourglassPortable.exe` | Works | No problems |
