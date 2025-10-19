@@ -25,7 +25,7 @@ In the case of Jumplist Creator, since it doesn't set any explicit AppId Windows
 
 It's possible for a program to set its AppId to match that of a different program, which will cause Windows to write to the same jumplist file(s) and also group windows of that original program onto the program declaring itself as having that same AppId.
 
-Some tools have been made to alternatively modify Windows shortcut (LNK) files to have an AppId of another program's to achieve the same effect. This aspect is covered in this [other page]() of this wiki, covering some use cases.
+Some tools have been made to alternatively modify Windows shortcut (LNK) files to have an AppId of another program's to achieve the same effect. This aspect is covered in this [other page](https://github.com/chocmake/JumplistCreator/wiki/Changing-the-AppId-of-a-Windows-shortcut) of this wiki, covering some use cases.
 
 ## Resetting a jumplist
 
