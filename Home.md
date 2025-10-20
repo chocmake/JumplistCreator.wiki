@@ -33,4 +33,4 @@ You can clear/reset a given program's jumplist by determining which file is resp
 
 For example, File Explorer's jumplist is stored as `f01b4d95cf55d32a.automaticDestinations-ms`, as it only contains recent items (and pinned *Quick Access* directories). Removing this file will result in the recent items being cleared along with resetting the *Quick Access* pinned items back to their defaults.
 
-> The IDs used for these jumplist files aren't the AppIds mentioned previously but unique to jumplist files.
+> The IDs used for these jumplist filenames aren't the AppIds per se mentioned previously but a hash-like value [based on](https://www.hexacorn.com/blog/2013/04/30/jumplists-file-names-and-appid-calculator/) the AppId.
